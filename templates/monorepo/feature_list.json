@@ -1,0 +1,8 @@
+{
+  "project": "{{project_name}}",
+  "type": "monorepo",
+  "author": "{{author}}",
+  "generated": "{{date}}",
+  "workspaces": {{workspaces_json}},
+  "features": []
+}

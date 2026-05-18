@@ -1,0 +1,7 @@
+{
+  "project": "{{project_name}}",
+  "stack": "{{stack}}",
+  "author": "{{author}}",
+  "generated": "{{date}}",
+  "features": []
+}
